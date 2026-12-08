@@ -1,4 +1,4 @@
-// Central business details. Values marked PLACEHOLDER must be replaced before launch.
+// Central business details, also used in the JSON-LD that search engines read.
 export const site = {
   name: 'Jack Daniel’s Yorkshire Detailing Company',
   shortName: 'JD Yorkshire Detailing',
@@ -7,9 +7,9 @@ export const site = {
   serviceArea: 'Barnsley based · Yorkshire coverage',
   instagramHandle: 'jackdydc',
   instagramUrl: 'https://www.instagram.com/jackdydc/',
-  phone: '07000 000000', // PLACEHOLDER
-  phoneHref: 'tel:+447000000000', // PLACEHOLDER
-  email: 'hello@jdyorkshiredetailingcompany.com', // PLACEHOLDER
+  phone: '07818 611061',
+  phoneHref: 'tel:+447818611061',
+  email: 'jackdanielsydc@gmail.com',
   // Service-area business: no street address is published.
   locality: 'Barnsley',
   region: 'South Yorkshire', // Postal county of Barnsley, not the coverage area (see coverageArea)
