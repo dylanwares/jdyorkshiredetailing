@@ -73,7 +73,7 @@ After a production deploy, check:
 ## How it works
 
 ```
-src/data/site.ts              Business details: name, phone, email, hours, towns covered. Also used in the JSON-LD
+src/data/site.ts              Business details: name, phone, email, towns covered. Also used in the JSON-LD
 src/lib/prices.ts             getPrices(): sheet CSV → papaparse → zod → grouped by category.
                               10-minute cache; on failure serves the last good copy, then the fallback JSON
 src/lib/gallery.ts            getGalleryImages(): Drive files.list (JPEG/PNG/WebP, newest first).

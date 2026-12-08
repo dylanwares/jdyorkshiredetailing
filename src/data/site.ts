@@ -10,11 +10,6 @@ export const site = {
   phone: '07000 000000', // PLACEHOLDER
   phoneHref: 'tel:+447000000000', // PLACEHOLDER
   email: 'hello@jdyorkshiredetailingcompany.com', // PLACEHOLDER
-  hours: 'Mon–Sat, 8am–6pm', // PLACEHOLDER
-  // Machine-readable version of `hours` for search engines. Keep the two in step. PLACEHOLDER
-  openingHours: [
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '18:00' },
-  ],
   // Service-area business: no street address is published.
   locality: 'Barnsley',
   region: 'South Yorkshire', // Postal county of Barnsley, not the coverage area (see coverageArea)

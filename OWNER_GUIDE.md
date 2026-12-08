@@ -89,4 +89,4 @@ These help people find you on Google:
 
 If anything looks wrong on the site, contact **Dylan Wares**: _[add phone / email]_.
 
-To change your phone number, opening hours, email address or the towns you cover, ask Dylan. Those details aren't in the sheet.
+To change your phone number, email address or the towns you cover, ask Dylan. Those details aren't in the sheet.

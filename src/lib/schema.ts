@@ -33,12 +33,6 @@ export function businessSchema(categories: PriceCategory[], extra: Record<string
       { '@type': 'AdministrativeArea', name: site.coverageArea },
       ...site.areaServed.map((name) => ({ '@type': 'City', name })),
     ],
-    openingHoursSpecification: site.openingHours.map((h) => ({
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: h.days,
-      opens: h.opens,
-      closes: h.closes,
-    })),
     sameAs: [site.instagramUrl],
     priceRange: priceRange(categories),
     ...extra,
